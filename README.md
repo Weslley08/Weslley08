@@ -22,6 +22,52 @@ const weslley = {
 
 ---
 
+## 🧭 What I'm Building
+
+I work across **full-stack development, cloud infrastructure, DevOps, developer tooling, AI-assisted workflows, and home automation**. My projects connect application engineering with real-world integrations, security practices, and automated delivery.
+
+- **AI & developer tooling:** rule-based model routing, developer CLIs, local tooling, and automation workflows.
+- **Cloud & serverless:** AWS Lambda, AWS SAM, Amazon DynamoDB, IAM, SSM Parameter Store, CloudFormation, and event-driven integrations.
+- **Infrastructure & homelab:** Proxmox VE, Home Assistant, Tailscale, Linux, REST APIs, WebSocket, and secure remote connectivity.
+- **Engineering quality:** GitHub Actions, reusable CI/CD workflows, testing, release management, CodeQL, and dependency/security checks.
+
+<details>
+<summary><b>🔍 More technologies & platforms I've worked with</b></summary>
+<br/>
+
+| Area | Technologies & platforms |
+| --- | --- |
+| Systems & tooling | **Rust**, Cargo, cross-platform CLIs, Windows, Linux |
+| AI & automation | OpenAI API, Claude Code, Gemini API, MCP (Model Context Protocol), model routing |
+| AWS & serverless | AWS Lambda, AWS SAM, DynamoDB, CloudFormation, SSM Parameter Store, IAM |
+| Homelab & networking | Proxmox VE, Home Assistant, Tailscale, virtualization, HTTPS, OAuth 2.0 |
+| Smart home & integrations | Home Assistant REST/WebSocket, Samsung SmartThings, Tuya / Smart Life, Alexa integrations |
+| Delivery & security | GitHub Actions, GitHub Apps, IssueOps, reusable workflows, CodeQL, dependency review |
+| Application development | Python, JavaScript, Node.js, TypeScript, Rust, REST APIs |
+
+*This section complements the original tech stack below; project maturity and validation differ by repository.*
+
+</details>
+
+---
+
+## 📌 Selected Projects
+
+| Project | What it demonstrates |
+| --- | --- |
+| [CMR — Claude Model Router](https://github.com/Weslley08/cmr) | Experimental model routing with a **Rust CLI** and Claude Code integration; tests and policy-based routing. |
+| [OMR — OpenAI Model Router](https://github.com/Weslley08/omr) | OpenAI model-routing project, currently documented as an early-stage repository. |
+| [Repo Factory — GitHub IssueOps](https://github.com/Weslley08/repo-factory-starter) | Repository provisioning with **Python, GitHub Actions, GitHub Apps**, templates, and CI. |
+| [Ulanzi Plugin Pipeline](https://github.com/Weslley08/ulanzi-plugin-pipeline) | Shared **CI/CD**, quality gates, security checks, and release workflows for plugins. |
+| [Smart Home PRO](https://github.com/Weslley08/ulanzi-deck-smart-home-pro) | Development-stage plugin integrating **Home Assistant, SmartThings, and Tuya** via APIs; real-device validation pending. |
+| [Clima PRO](https://github.com/Weslley08/ulanzi-deck-clima-pro) | Weather integration and custom Ulanzi plugin UI. |
+| [System Monitor PRO](https://github.com/Weslley08/ulanzi-deck-system-monitor-pro) | Monitoring-oriented Ulanzi plugin development. |
+| [RDR2 Xbox Save Converter](https://github.com/Weslley08/rdr2-xbox-save-converter) | **Rust** desktop tooling, offline file conversion, and data-integrity validation. |
+
+Explore more projects in [my repositories](https://github.com/Weslley08?tab=repositories).
+
+---
+
 ## 🛠️ Tech Stack
 
 <details open>
