@@ -31,24 +31,6 @@ I work across **full-stack development, cloud infrastructure, DevOps, developer 
 - **Infrastructure & homelab:** Proxmox VE, Home Assistant, Tailscale, Linux, REST APIs, WebSocket, and secure remote connectivity.
 - **Engineering quality:** GitHub Actions, reusable CI/CD workflows, testing, release management, CodeQL, and dependency/security checks.
 
-<details>
-<summary><b>🔍 More technologies & platforms I've worked with</b></summary>
-<br/>
-
-| Area | Technologies & platforms |
-| --- | --- |
-| Systems & tooling | **Rust**, Cargo, cross-platform CLIs, Windows, Linux |
-| AI & automation | OpenAI API, Claude Code, Gemini API, MCP (Model Context Protocol), model routing |
-| AWS & serverless | AWS Lambda, AWS SAM, DynamoDB, CloudFormation, SSM Parameter Store, IAM |
-| Homelab & networking | Proxmox VE, Home Assistant, Tailscale, virtualization, HTTPS, OAuth 2.0 |
-| Smart home & integrations | Home Assistant REST/WebSocket, Samsung SmartThings, Tuya / Smart Life, Alexa integrations |
-| Delivery & security | GitHub Actions, GitHub Apps, IssueOps, reusable workflows, CodeQL, dependency review |
-| Application development | Python, JavaScript, Node.js, TypeScript, Rust, REST APIs |
-
-*This section complements the original tech stack below; project maturity and validation differ by repository.*
-
-</details>
-
 ---
 
 ## 📌 Selected Projects
@@ -82,6 +64,9 @@ Explore more projects in [my repositories](https://github.com/Weslley08?tab=repo
   <img src="assets/icons/typescript/typescript-plain.svg" width="45" height="45" alt="TypeScript" title="TypeScript"/>
   <img src="assets/icons/javascript/javascript-original.svg" width="45" height="45" alt="JavaScript" title="JavaScript"/>
   <img src="assets/icons/nodejs/nodejs-original.svg" width="45" height="45" alt="Node.js" title="Node.js"/>
+  <img src="assets/icons/rust/rust-profile.svg" width="45" height="45" alt="Rust" title="Rust"/>
+  <img src="assets/icons/rest-api/rest-api-profile.svg" width="45" height="45" alt="REST APIs" title="REST APIs"/>
+  <img src="assets/icons/websocket/websocket-profile.svg" width="45" height="45" alt="WebSocket" title="WebSocket"/>
 </p>
 </details>
 
@@ -110,6 +95,11 @@ Explore more projects in [my repositories](https://github.com/Weslley08?tab=repo
   <img src="assets/icons/jenkins/jenkins-original.svg" width="45" height="45" alt="Jenkins" title="Jenkins"/>
   <img src="assets/icons/linux/linux-original.svg" width="45" height="45" alt="Linux" title="Linux"/>
   <img src="assets/icons/nginx/nginx-original.svg" width="45" height="45" alt="Nginx" title="Nginx"/>
+  <img src="assets/icons/aws-lambda/aws-lambda-profile.svg" width="45" height="45" alt="AWS Lambda" title="AWS Lambda"/>
+  <img src="assets/icons/aws-sam/aws-sam-profile.svg" width="45" height="45" alt="AWS SAM" title="AWS SAM"/>
+  <img src="assets/icons/aws-cloudformation/aws-cloudformation-profile.svg" width="45" height="45" alt="AWS CloudFormation" title="AWS CloudFormation"/>
+  <img src="assets/icons/aws-ssm/aws-ssm-profile.svg" width="45" height="45" alt="AWS SSM Parameter Store" title="AWS SSM Parameter Store"/>
+  <img src="assets/icons/aws-iam/aws-iam-profile.svg" width="45" height="45" alt="AWS IAM" title="AWS IAM"/>
 </p>
 
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
@@ -146,6 +136,10 @@ Explore more projects in [my repositories](https://github.com/Weslley08?tab=repo
   <img src="assets/icons/vscode/vscode-original.svg" width="45" height="45" alt="VS Code" title="VS Code"/>
   <img src="assets/icons/jetbrains/jetbrains-original.svg" width="45" height="45" alt="JetBrains" title="JetBrains"/>
   <img src="assets/icons/figma/figma-original.svg" width="45" height="45" alt="Figma" title="Figma"/>
+  <img src="assets/icons/cargo/cargo-profile.svg" width="45" height="45" alt="Cargo" title="Cargo"/>
+  <img src="assets/icons/cli/cli-profile.svg" width="45" height="45" alt="Cross-platform CLIs" title="Cross-platform CLIs"/>
+  <img src="assets/icons/windows8/windows8-original.svg" width="45" height="45" alt="Windows" title="Windows"/>
+  <img src="assets/icons/clippy/clippy-profile.svg" width="45" height="45" alt="Clippy" title="Clippy"/>
 </p>
 <p align="left">
   <img src="assets/icons/gradle/gradle-plain.svg" width="45" height="45" alt="Gradle" title="Gradle"/>
@@ -158,6 +152,58 @@ Explore more projects in [my repositories](https://github.com/Weslley08?tab=repo
   <img src="assets/icons/tomcat/tomcat-original.svg" width="45" height="45" alt="Tomcat" title="Tomcat"/>
 </p>
 </details>
+
+<details open>
+<summary><b>🤖 AI & Developer Automation</b></summary>
+<br/>
+<p align="left">
+  <img src="assets/icons/openai-api/openai-api-profile.svg" width="45" height="45" alt="OpenAI API" title="OpenAI API"/>
+  <img src="assets/icons/codex/codex-profile.svg" width="45" height="45" alt="OpenAI Codex" title="OpenAI Codex"/>
+  <img src="assets/icons/claudecode/claudecode-profile.svg" width="45" height="45" alt="Claude Code" title="Claude Code"/>
+  <img src="assets/icons/googlegemini/googlegemini-profile.svg" width="45" height="45" alt="Gemini API" title="Gemini API"/>
+  <img src="assets/icons/modelcontextprotocol/modelcontextprotocol-profile.svg" width="45" height="45" alt="MCP (Model Context Protocol)" title="MCP (Model Context Protocol)"/>
+  <img src="assets/icons/model-routing/model-routing-profile.svg" width="45" height="45" alt="Model routing" title="Model routing"/>
+</p>
+</details>
+
+<details open>
+<summary><b>🖥️ Infrastructure & Networking</b></summary>
+<br/>
+<p align="left">
+  <img src="assets/icons/proxmox/proxmox-profile.svg" width="45" height="45" alt="Proxmox VE" title="Proxmox VE"/>
+  <img src="assets/icons/tailscale/tailscale-profile.svg" width="45" height="45" alt="Tailscale" title="Tailscale"/>
+  <img src="assets/icons/virtualization/virtualization-profile.svg" width="45" height="45" alt="Virtualization" title="Virtualization"/>
+  <img src="assets/icons/https/https-profile.svg" width="45" height="45" alt="HTTPS" title="HTTPS"/>
+  <img src="assets/icons/oauth2/oauth2-profile.svg" width="45" height="45" alt="OAuth 2.0" title="OAuth 2.0"/>
+</p>
+</details>
+
+<details open>
+<summary><b>🏠 IoT & Smart Home</b></summary>
+<br/>
+<p align="left">
+  <img src="assets/icons/homeassistant/homeassistant-profile.svg" width="45" height="45" alt="Home Assistant" title="Home Assistant"/>
+  <img src="assets/icons/smartthings/smartthings-profile.svg" width="45" height="45" alt="Samsung SmartThings" title="Samsung SmartThings"/>
+  <img src="assets/icons/tuya/tuya-profile.svg" width="45" height="45" alt="Tuya / Smart Life" title="Tuya / Smart Life"/>
+  <img src="assets/icons/alexa/alexa-profile.svg" width="45" height="45" alt="Alexa integrations" title="Alexa integrations"/>
+  <img src="assets/icons/ulanzi/ulanzi-profile.svg" width="45" height="45" alt="Ulanzi SDK" title="Ulanzi SDK"/>
+</p>
+</details>
+
+<details open>
+<summary><b>🛡️ Security & Software Quality</b></summary>
+<br/>
+<p align="left">
+  <img src="assets/icons/github-apps/github-apps-profile.svg" width="45" height="45" alt="GitHub Apps" title="GitHub Apps"/>
+  <img src="assets/icons/issueops/issueops-profile.svg" width="45" height="45" alt="IssueOps" title="IssueOps"/>
+  <img src="assets/icons/reusable-workflows/reusable-workflows-profile.svg" width="45" height="45" alt="Reusable CI/CD workflows" title="Reusable CI/CD workflows"/>
+  <img src="assets/icons/codeql/codeql-profile.svg" width="45" height="45" alt="CodeQL" title="CodeQL"/>
+  <img src="assets/icons/dependabot/dependabot-profile.svg" width="45" height="45" alt="Dependabot" title="Dependabot"/>
+  <img src="assets/icons/dependency-review/dependency-review-profile.svg" width="45" height="45" alt="Dependency review" title="Dependency review"/>
+</p>
+</details>
+
+*Project maturity and validation differ by repository. See [icon sources and licenses](assets/icons/PROFILE-ICON-LICENSES.md).*
 
 ## 🤝 Let's Connect!
 
